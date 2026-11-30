@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <!--
-        Course: CIS133DA
-        Section: #
-        Lesson: 
-    -->
-    <title>Template</title>
-    <meta charset="UTF-8">
-    <meta name="author" content="">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+<!--
+    Author: Emerson Pereira
+    Course: CIS133DA
+    Section: 27487
+    Lesson: Lesson 11
+-->
+<title>Schedule - Computer Systems Inc.</title>
+<meta charset="UTF-8">
+<meta name="author" content="Emerson Pereira">
+<meta name="description" content="Schedule an appointment and view service pricing for Computer Systems Inc.">
+<meta name="keywords" content="computer repair, data recovery, software installation, schedule appointment">
     <link rel="stylesheet" href="css/default_style.css">
 </head>
 <body>
@@ -97,13 +98,15 @@
                 <label for="comments">Additional Comments:</label>
                 <textarea id="comments"></textarea>
                 <br>
-                <button type="reset">Reset form</button>
-                <button type="submit">Submit form</button>
+                <button type="reset" onclick="formReset()">Reset form</button>
+                <button type="submit" onclick="formSubmit()">Submit form</button>
             </form>
+            <p id="resetMessage">The form has been reset.</p>
         </main>
         <footer>
-            <p><small>Photo by <a href="https://unsplash.com/@clintbustrillos">Clint Bustrillos</a><br>Copyright by MEID &copy; 2023</small></p>
+            <p><small>Photo by <a href="https://unsplash.com/@clintbustrillos">Clint Bustrillos</a><br>Copyright by MEID &copy; 2023</small> Last Modified - <span id="lastModified"></span></p>
         </footer>
     </div>
+    <script src="scripts/javascript.js"></script>
 </body>
 </html>
